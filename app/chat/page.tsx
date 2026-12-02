@@ -17,7 +17,7 @@ export default function ChatPage() {
     <div className="flex min-h-screen flex-col bg-background">
       <Header />
 
-      <main className="flex-1">
+      <main className="flex-1"> 
         {/* Hero Section */}
                       <section className="bg-gradient-to-b from-primary/10 to-background py-16 md:py-24">
                 <div className="container mx-auto px-4 md:px-6">
