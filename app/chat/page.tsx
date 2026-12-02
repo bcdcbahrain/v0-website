@@ -203,7 +203,7 @@ export default function ChatPage() {
           </div>
         </section>
 
-        {/* CTA */}
+       {/* CTA */}
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-2xl text-center">
@@ -213,6 +213,7 @@ export default function ChatPage() {
               <p className="mt-4 text-muted-foreground">
                 Take the first step today. The advisors are here to guide you with
                 patience, knowledge, and compassion.
+              </p>
               <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
                 <Button asChild size="lg" className="bg-green-600 hover:bg-green-700">
                   <a
