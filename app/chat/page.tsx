@@ -74,7 +74,7 @@ export default function ChatPage() {
             </p>
             <Button asChild className="w-full bg-green-600 hover:bg-green-700">
               <a
-                    href="https://wa.me/966597581139"
+                    href="https://wa.me/923271232276"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -140,8 +140,8 @@ export default function ChatPage() {
               Prefer to speak directly? Call our centre for a real-time conversation. 
             </p>
             <Button asChild variant="outline" className="w-full">
-              <a href="tel:+966597581139">
-                Call +966597581139
+              <a href="tel:+923271232276">
+                Call +923271232276
                 <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
