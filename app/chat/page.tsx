@@ -34,7 +34,7 @@ export default function ChatPage() {
                         
                         <p className="mt-6 text-pretty text-lg text-muted-foreground md:text-xl max-w-2xl mx-auto">
                           Have questions about Islam? Want to learn more about the correct
-                          creed of faith? Our advisors at <strong>IslamReligion.Com</strong> are ready to talk with you.
+                          creed of faith? The advisors at <strong>IslamReligion.Com</strong> are ready to talk with you.
                         </p>
               
                         <div className="mt-10">
@@ -70,7 +70,7 @@ export default function ChatPage() {
           </CardHeader>
           <CardContent className="space-y-4">
             <p className="text-sm text-muted-foreground">
-              Connect with our advisors directly through WhatsApp for a personal conversation.
+              Connect with the advisors directly through WhatsApp for a personal conversation.
             </p>
             <Button asChild className="w-full bg-green-600 hover:bg-green-700">
               <a
@@ -95,7 +95,7 @@ export default function ChatPage() {
           </CardHeader>
           <CardContent className="space-y-4">
             <p className="text-sm text-muted-foreground">
-              Reach out to our team via Facebook Messenger for authentic Islamic guidance.
+              Reach out to the team via Facebook Messenger for authentic Islamic guidance.
             </p>
             <Button asChild className="w-full bg-blue-600 hover:bg-blue-700">
               <a href="https://m.me/100630161994563?ref=islamreligion_chat_page" target="_blank" rel="noopener noreferrer">
@@ -211,9 +211,8 @@ export default function ChatPage() {
                 Ready to Begin Your Journey?
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Take the first step today. Our advisors are here to guide you with
+                Take the first step today. The advisors are here to guide you with
                 patience, knowledge, and compassion.
-              </p>
               <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
                 <Button asChild size="lg" className="bg-green-600 hover:bg-green-700">
                   <a
