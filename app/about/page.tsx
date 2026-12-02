@@ -95,7 +95,7 @@ export default function AboutPage() {
                   <p className="text-pretty leading-relaxed">
                     We believe that every person deserves access to the true
                     teachings of our common Creator, presented with compassion, patience, and
-                    understanding. Our team of dedicated advisors works tirelessly
+                    understanding. A team of chat advisors work tirelessly
                     to answer questions, address concerns, and guide individuals on
                     their spiritual journey.
                   </p>
