@@ -704,6 +704,16 @@ const categories = [
         driveUrl: "https://drive.google.com/file/d/15TV0iOVdkKu-1Dja43WVTt2jaRgdp4c8/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=15TV0iOVdkKu-1Dja43WVTt2jaRgdp4c8",
       },
+        {
+        title: "The Obisidian Miracle",
+        description: "How a 1212 year-old heiroglyphics revealed a Quranic miracle.",
+        category: "Intermediate",
+        status: "New",
+        type: "PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/pyramid-texts-in-quran.pdf",
+        downloadUrl: "/docs/pyramid-texts-in-quran.pdf",
+      },
       {
         title: "Be Like The Bee",
         description: "Exploring Bio-mimicry, natural mechanics and spiritual reflections in Surah An-Nahl",
