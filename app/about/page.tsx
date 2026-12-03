@@ -148,12 +148,12 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Partnership */}
+        {/* Collaborations */}
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-3xl text-center">
               <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
-                Our Partners
+                Our Collaborators
               </h2>
               <p className="mt-4 text-muted-foreground">
                 We work alongside respected organizations to ensure the authenticity
