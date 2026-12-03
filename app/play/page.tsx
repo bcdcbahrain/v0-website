@@ -86,7 +86,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "9️⃣9️⃣Attributes Match (🏴󠁧󠁢󠁥󠁮󠁧󠁿English)",
+        title: "9️⃣9️⃣Attributes Match (English)",
         description: "Drag-and-drop matching game to learn the 99 Names of Allah in English.",
         category: "Names of Allah",
         path: "/web/attributes-match.html",
@@ -96,6 +96,12 @@ const gameSections: LearningSection[] = [
         description: "Drag-and-drop game to learn the 99 Names of Allah in Tamil.",
         category: "Names of Allah",
         path: "/web/tamil-attributes.html",
+      },
+      {
+        title: "🕌 Islamic Foundations Match 🔗",
+        description: "Master the core pillars of Islam, Imaan, Salah, Sawm, Zakah & Hajj.",
+        category: "Matching",
+        path: "/web/islamic-foundations-match.html",
       },
     ],
   },
