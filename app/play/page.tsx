@@ -200,6 +200,12 @@ const gameSections: LearningSection[] = [
         category: "Finance",
         path: "/web/islam-loan.html",
       },
+        {
+        title: "💖 Polishing the Heart 💛 (Tazkiyah Visualizer)",
+        description: "Tazkiyah Visualizer & Daily Sunnah Tracker in Tamil, Malayalam, English",
+        category: "Worship",
+        path: "/web/heart-tazkiyah.html",
+      },
       {
         title: "For All Moms (Ummi)",
         description: "Animative, heartfelt compendium of supplications (Duas) for mothers.",
