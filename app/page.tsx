@@ -104,7 +104,7 @@ export default function HomePage() {
                 </h2>
                 <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
                   Have questions about Islam? Want to learn more about the correct
-                  creed of faith? Our advisors are ready to talk.
+                  creed of faith? Chat advisors are ready to talk with you.
                 </p>
                 <ul className="space-y-4">
                   <li className="flex items-start gap-3">
