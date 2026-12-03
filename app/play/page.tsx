@@ -207,7 +207,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Loan Outcomes & Takaful Quiz",
+        title: "💰 Loan Outcomes & Takaful Quiz 🏆",
         description: "Explore Islamic finance principles, cooperative systems, and economic ethics.",
         category: "Finance",
         path: "/web/islam-loan.html",
