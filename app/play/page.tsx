@@ -234,7 +234,7 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-200",
     modules: [
       {
-        title: "🐪 Memory Match 🇸🇦 ",
+        title: "🐪 Memory Match 🌴",
         description: "Match Arabic words with their English translations to strengthen memory and vocabulary.",
         category: "Vocabulary Game",
         path: "/games/memory",
@@ -270,19 +270,19 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Arabic Pronouns",
+        title: "🌴 Arabic Pronouns 📝",
         description: "Learn core Arabic pronouns by tapping matching cards.",
         category: "Grammar",
         path: "/web/arabic-pronouns.html",
       },
       {
-        title: "Arabic Wordfind",
+        title: "🔡 Arabic Wordfind 📌",
         description: "Interactive grid puzzle to locate Quranic Arabic words.",
         category: "Word Game",
         path: "/web/arabic-wordfind.html",
       },
       {
-        title: "Arabic Cases & Idafah Games",
+        title: "🌴 Arabic Cases & Idafah Games 🎯",
         description: "Dropdown and drag-and-drop challenges for noun cases and possession constructs.",
         category: "Grammar Drill",
         path: "/web/arabic-idafah-i.html",
