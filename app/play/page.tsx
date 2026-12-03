@@ -98,8 +98,14 @@ const gameSections: LearningSection[] = [
         path: "/web/tamil-attributes.html",
       },
       {
-        title: "🕌 Islamic Foundations Match 🔗",
-        description: "Master the core pillars of Islam, Imaan, Salah, Sawm, Zakah & Hajj.",
+        title: "🕌 Islamic Foundations Match -I 🔗",
+        description: "Master the pillars of Islam, Imaan, Salah, Sawm, Zakah & Hajj ->foundational.",
+        category: "Matching",
+        path: "/web/four-foundations-match.html",
+      },
+      {
+        title: "🕌 Islamic Foundations Match -II 🔗",
+        description: "Master the pillars of  Wudu, Shahadah Conditions, Levels of Din & Maqasid al-Shariah.",
         category: "Matching",
         path: "/web/islamic-foundations-match.html",
       },
@@ -113,7 +119,7 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-200",
     modules: [
       {
-        title: "Al-Fatiha Quiz",
+        title: "📖 Al-Fatiha Quiz 1️⃣",
         description: "Comprehensive quiz covering the Opening Surah of the Noble Quran in a single session.",
         category: "Surah Quiz",
         path: "/quizzes/surah/1",
@@ -122,7 +128,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Surah Al-Ikhlas Quiz",
+        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣2️⃣",
         description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
         category: "Surah Quiz",
         path: "/quizzes/surah/112",
@@ -131,7 +137,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Surah Al-Falaq Quiz",
+        title: "📖 Surah Al-Falaq Quiz 1️⃣1️⃣3️⃣",
         description: "Learn vocabulary, related hadeeth, tafsir and reasons for revelation of Surah Al-Falaq.",
         category: "Surah Quiz",
         path: "/quizzes/surah/113",
@@ -140,7 +146,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Surah An-Nas Quiz",
+        title: "📖 Surah An-Nas Quiz 1️⃣1️⃣4️⃣",
         description: "Test your knowledge and vocabulary from the last chapter: Surah An-Nas.",
         category: "Surah Quiz",
         path: "/quizzes/surah/114",
@@ -149,7 +155,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Make Quranic Ayats",
+        title: "📖 Make Quranic Ayats 🧩",
         description: "Arrange Arabic words in the correct order to form complete Quranic ayats.",
         category: "Quran Puzzle",
         path: "/games/quranic-ayats",
