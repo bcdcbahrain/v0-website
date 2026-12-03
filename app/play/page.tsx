@@ -52,32 +52,32 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-200",
     modules: [
       {
-        title: "Islam Basics",
+        title: "🌱 Islam Basics 1️⃣",
         description: "Foundational teachings and core creed interactive education engine.",
         category: "Aqeedah",
         path: "/web/ky-islam-basics.html",
         tag: "Recommended First",
       },
       {
-        title: "Islam Easy Quiz",
+        title: "👌 Islam Easy Quiz ✅",
         description: "Accessible beginner quiz module testing essential Islamic knowledge.",
         category: "Quiz",
         path: "/web/ky-islam-easy-quiz.html",
       },
       {
-        title: "Islam Match",
+        title: "🕋 Islam Match 🌙",
         description: "Interactive card-matching educational engine for core Islamic principles.",
         category: "Puzzle",
         path: "/web/islam-match.html",
       },
       {
-        title: "Match Islamic Terms",
+        title: "🕌 Match Islamic Terms 🔗",
         description: "A beginner-friendly minimalist matching quiz for key Islamic terms.",
         category: "Matching",
         path: "/web/match-islamic-terms.html",
       },
       {
-        title: "Asma-Ul-Husna Puzzle",
+        title: "🧩Asma-Ul-Husna Puzzle 🎮",
         description: "Match jumbled Arabic and English Names of Allah and learn through play.",
         category: "Names of Allah",
         path: "/games/matching/divine-attributes",
@@ -86,13 +86,13 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Attributes Match (English)",
+        title: "9️⃣9️⃣Attributes Match (🏴󠁧󠁢󠁥󠁮󠁧󠁿English)",
         description: "Drag-and-drop matching game to learn the 99 Names of Allah in English.",
         category: "Names of Allah",
         path: "/web/attributes-match.html",
       },
       {
-        title: "Attributes Match (Tamil)",
+        title: "9️⃣9️⃣ Attributes Match (ௐ Tamil)",
         description: "Drag-and-drop game to learn the 99 Names of Allah in Tamil.",
         category: "Names of Allah",
         path: "/web/tamil-attributes.html",
