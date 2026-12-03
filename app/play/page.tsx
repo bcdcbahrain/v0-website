@@ -164,7 +164,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Top 10 Quranic Surahs",
+        title: "🏆 Top 10 Quranic Surahs 📖",
         description: "Listen to beautiful recitations of essential Surahs by Sheikh Mahmoud Khalil Al-Husary.",
         category: "Recitation",
         path: "/web/top-ten-quran.html",
@@ -179,26 +179,26 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-200",
     modules: [
       {
-        title: "Arkans of Salah",
+        title: "🏛️Arkans of Salah 🕌",
         description: "Interactive module detailing the 14 essential pillars (Arkans) of prayer with a quiz.",
         category: "Prayer Guide",
         path: "/web/arkans-salah.html",
         tag: "Essential",
       },
       {
-        title: "Islamic Months Quiz",
+        title: "🌙 Islamic Months Quiz 🗓️",
         description: "Learn and test your knowledge of the Hijri calendar and sacred milestones.",
         category: "Calendar",
         path: "/web/islamic-months-quiz.html",
       },
       {
-        title: "Life Choices Quiz",
+        title: "🤷 Life Choices Quiz ⌛",
         description: "Interactive scenario quiz training everyday ethical choices and spiritual reflection.",
         category: "Ethics",
         path: "/web/life-choices-quiz.html",
       },
       {
-        title: "Islamic Finance Game",
+        title: "🕌 Islamic Finance Game 💰",
         description: "Navigate ethical financial decisions and learn Islamic principles through interactive scenarios and choices.",
         category: "Finance",
         path: "https://isfin.vercel.app/",
@@ -219,7 +219,7 @@ const gameSections: LearningSection[] = [
         path: "/web/heart-tazkiyah.html",
       },
       {
-        title: "For All Moms (Ummi)",
+        title: "💖 For All Moms 👩(Ummi)",
         description: "Animative, heartfelt compendium of supplications (Duas) for mothers.",
         category: "Dua",
         path: "/web/ummi.html",
@@ -234,7 +234,7 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-200",
     modules: [
       {
-        title: "Memory Match",
+        title: "🐪 Memory Match 🇸🇦 ",
         description: "Match Arabic words with their English translations to strengthen memory and vocabulary.",
         category: "Vocabulary Game",
         path: "/games/memory",
@@ -243,7 +243,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "General Quiz",
+        title: "📖 General Quiz 🏆",
         description: "Comprehensive quiz covering 400 words from the Quranic dictionary in multiple sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes",
@@ -252,7 +252,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Category Quiz",
+        title: "🗂️ Category Quiz ✅",
         description: "Learn vocabulary organized by categories such as divine attributes, prophets, ethics, and more.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories",
@@ -261,7 +261,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Reverse Word Quiz",
+        title: "🔄 Reverse Word Quiz 💡",
         description: "Challenge yourself by selecting the correct Arabic word from English meanings.",
         category: "Vocabulary Quiz",
         path: "/quizzes/reverse",
