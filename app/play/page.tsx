@@ -444,7 +444,7 @@ const gameSections: LearningSection[] = [
         ...additionalSurahQuizzes,
     ],
   },
-},
+}
 ];
 
 export default function PlayPage() {
