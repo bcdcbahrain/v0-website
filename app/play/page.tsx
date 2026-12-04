@@ -465,7 +465,7 @@ export default function PlayPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-            Learn & Play
+            Play & Learn
           </h1>
 
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
