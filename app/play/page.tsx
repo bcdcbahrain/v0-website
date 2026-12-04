@@ -92,8 +92,6 @@ interface LearningSection {
   modules: GameModule[];
 }
 
-
-
 const gameSections: LearningSection[] = [
   {
     id: "foundations",
@@ -162,79 +160,7 @@ const gameSections: LearningSection[] = [
       },
     ],
   },
-  {
-    id: "quran",
-    title: "2. Quran & Short Surahs",
-    subtitle: "Build a first connection with the Quran through short, familiar Surahs and playful activities",
-    icon: BookOpen,
-    badgeColor: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-200",
-    modules: [
-       {
-        title: "📖 Make Quranic Ayats 🧩",
-        description: "Arrange Arabic words in the correct order to form complete Quranic ayats.",
-        category: "Quran Puzzle",
-        path: "/games/quranic-ayats",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-      {
-        title: "🏆 Top 10 Quranic Surahs 📖",
-        description: "Listen to beautiful recitations of essential Surahs by Sheikh Mahmoud Khalil Al-Husary.",
-        category: "Recitation",
-        path: "/web/top-ten-quran.html",
-      },
-      {
-        title: "📖 Al-Fatiha Quiz 1️⃣",
-        description: "Comprehensive quiz covering the Opening Surah of the Noble Quran in a single session.",
-        category: "Surah Quiz",
-        path: "/quizzes/surah/1",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-      {
-        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣1️⃣",
-        description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
-        category: "Surah Quiz",
-        path: "/quizzes/surah/111",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-      {
-        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣2️⃣",
-        description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
-        category: "Surah Quiz",
-        path: "/quizzes/surah/112",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-      {
-        title: "📖 Surah Al-Falaq Quiz 1️⃣1️⃣3️⃣",
-        description: "Learn vocabulary, related hadeeth, tafsir and reasons for revelation of Surah Al-Falaq.",
-        category: "Surah Quiz",
-        path: "/quizzes/surah/113",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-      {
-        title: "📖 Surah An-Nas Quiz 1️⃣1️⃣4️⃣",
-        description: "Test your knowledge and vocabulary from the last chapter: Surah An-Nas.",
-        category: "Surah Quiz",
-        path: "/quizzes/surah/114",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-     
-        ...additionalSurahQuizzes,
-    ],
-  },
-  {
-    id: "worship",
+  id: "worship",
     title: "3. Daily Worship & Living",
     subtitle: "Learn practical worship, the Islamic calendar, and everyday ethical choices",
     icon: Compass,
@@ -447,6 +373,77 @@ const gameSections: LearningSection[] = [
       },
     ],
   },
+  {
+    id: "quran",
+    title: "2. Quran & Short Surahs",
+    subtitle: "Build a first connection with the Quran through short, familiar Surahs and playful activities",
+    icon: BookOpen,
+    badgeColor: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-200",
+    modules: [
+       {
+        title: "📖 Make Quranic Ayats 🧩",
+        description: "Arrange Arabic words in the correct order to form complete Quranic ayats.",
+        category: "Quran Puzzle",
+        path: "/games/quranic-ayats",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+      {
+        title: "🏆 Top 10 Quranic Surahs 📖",
+        description: "Listen to beautiful recitations of essential Surahs by Sheikh Mahmoud Khalil Al-Husary.",
+        category: "Recitation",
+        path: "/web/top-ten-quran.html",
+      },
+      {
+        title: "📖 Al-Fatiha Quiz 1️⃣",
+        description: "Comprehensive quiz covering the Opening Surah of the Noble Quran in a single session.",
+        category: "Surah Quiz",
+        path: "/quizzes/surah/1",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+      {
+        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣1️⃣",
+        description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
+        category: "Surah Quiz",
+        path: "/quizzes/surah/111",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+      {
+        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣2️⃣",
+        description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
+        category: "Surah Quiz",
+        path: "/quizzes/surah/112",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+      {
+        title: "📖 Surah Al-Falaq Quiz 1️⃣1️⃣3️⃣",
+        description: "Learn vocabulary, related hadeeth, tafsir and reasons for revelation of Surah Al-Falaq.",
+        category: "Surah Quiz",
+        path: "/quizzes/surah/113",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+      {
+        title: "📖 Surah An-Nas Quiz 1️⃣1️⃣4️⃣",
+        description: "Test your knowledge and vocabulary from the last chapter: Surah An-Nas.",
+        category: "Surah Quiz",
+        path: "/quizzes/surah/114",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+        ...additionalSurahQuizzes,
+    ],
+  },
+},
 ];
 
 export default function PlayPage() {
