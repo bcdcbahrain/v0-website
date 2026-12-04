@@ -16,6 +16,55 @@ import {
   BriefcaseBusiness,
 } from "lucide-react";
 
+const SURAH_QUIZ_NAMES = [
+  [77, "Al-Mursalat"],
+  [78, "An-Naba"],
+  [79, "An-Nazi'at"],
+  [80, "Abasa"],
+  [81, "At-Takwir"],
+  [82, "Al-Infitar"],
+  [83, "Al-Mutaffifin"],
+  [84, "Al-Inshiqaq"],
+  [85, "Al-Buruj"],
+  [86, "At-Tariq"],
+  [87, "Al-A'la"],
+  [88, "Al-Ghashiyah"],
+  [89, "Al-Fajr"],
+  [90, "Al-Balad"],
+  [91, "Ash-Shams"],
+  [92, "Al-Layl"],
+  [93, "Ad-Duha"],
+  [94, "Ash-Sharh"],
+  [95, "At-Tin"],
+  [96, "Al-Alaq"],
+  [97, "Al-Qadr"],
+  [98, "Al-Bayyinah"],
+  [99, "Az-Zalzalah"],
+  [100, "Al-Adiyat"],
+  [101, "Al-Qariah"],
+  [102, "At-Takathur"],
+  [103, "Al-Asr"],
+  [104, "Al-Humazah"],
+  [105, "Al-Fil"],
+  [106, "Quraysh"],
+  [107, "Al-Ma'un"],
+  [108, "Al-Kawthar"],
+  [109, "Al-Kafirun"],
+  [110, "An-Nasr"],
+  [111, "Al-Masad"],
+] as const;
+
+const additionalSurahQuizzes: GameModule[] =
+  SURAH_QUIZ_NAMES.map(([number, name]) => ({
+    title: `📖 Surah ${name} Quiz (${number})`,
+    description: `Test your knowledge and vocabulary from Surah ${name}.`,
+    category: "Surah Quiz",
+    path: `/quizzes/surah/${number}`,
+    external: true,
+    tag: "KALAM",
+    baseUrl: KALAM_BASE_URL,
+  }));
+
 export const metadata = {
   title: 'Play (Learn via Fun & Games) - BCDC',
   description: 'Interactive Islamic educational games, puzzles, journeys, and quizzes designed for New Muslims and beginners.',
@@ -119,10 +168,25 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-200",
     modules: [
       {
+        title: "🏆 Top 10 Quranic Surahs 📖",
+        description: "Listen to beautiful recitations of essential Surahs by Sheikh Mahmoud Khalil Al-Husary.",
+        category: "Recitation",
+        path: "/web/top-ten-quran.html",
+      },
+      {
         title: "📖 Al-Fatiha Quiz 1️⃣",
         description: "Comprehensive quiz covering the Opening Surah of the Noble Quran in a single session.",
         category: "Surah Quiz",
         path: "/quizzes/surah/1",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
+      {
+        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣2️⃣",
+        description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
+        category: "Surah Quiz",
+        path: "/quizzes/surah/111",
         external: true,
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
@@ -163,12 +227,7 @@ const gameSections: LearningSection[] = [
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
       },
-      {
-        title: "🏆 Top 10 Quranic Surahs 📖",
-        description: "Listen to beautiful recitations of essential Surahs by Sheikh Mahmoud Khalil Al-Husary.",
-        category: "Recitation",
-        path: "/web/top-ten-quran.html",
-      },
+        ...additionalSurahQuizzes,
     ],
   },
   {
