@@ -16,6 +16,9 @@ import {
   BriefcaseBusiness,
 } from "lucide-react";
 
+const BCDC_BASE_URL = "https://cvemrafi.vercel.app";
+const KALAM_BASE_URL = "https://v0-kalam.vercel.app";
+
 const SURAH_QUIZ_NAMES = [
   [77, "Al-Mursalat"],
   [78, "An-Naba"],
@@ -89,8 +92,7 @@ interface LearningSection {
   modules: GameModule[];
 }
 
-const BCDC_BASE_URL = "https://cvemrafi.vercel.app";
-const KALAM_BASE_URL = "https://v0-kalam.vercel.app";
+
 
 const gameSections: LearningSection[] = [
   {
@@ -167,6 +169,15 @@ const gameSections: LearningSection[] = [
     icon: BookOpen,
     badgeColor: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-200",
     modules: [
+       {
+        title: "📖 Make Quranic Ayats 🧩",
+        description: "Arrange Arabic words in the correct order to form complete Quranic ayats.",
+        category: "Quran Puzzle",
+        path: "/games/quranic-ayats",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
       {
         title: "🏆 Top 10 Quranic Surahs 📖",
         description: "Listen to beautiful recitations of essential Surahs by Sheikh Mahmoud Khalil Al-Husary.",
@@ -183,7 +194,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣2️⃣",
+        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣1️⃣",
         description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
         category: "Surah Quiz",
         path: "/quizzes/surah/111",
@@ -218,15 +229,7 @@ const gameSections: LearningSection[] = [
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
       },
-      {
-        title: "📖 Make Quranic Ayats 🧩",
-        description: "Arrange Arabic words in the correct order to form complete Quranic ayats.",
-        category: "Quran Puzzle",
-        path: "/games/quranic-ayats",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
+     
         ...additionalSurahQuizzes,
     ],
   },
