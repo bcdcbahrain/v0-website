@@ -157,9 +157,10 @@ const gameSections: LearningSection[] = [
         description: "Master the pillars of  Wudu, Shahadah Conditions, Levels of Din & Maqasid al-Shariah.",
         category: "Matching",
         path: "/web/islamic-foundations-match.html",
-      },
+       },
     ],
   },
+  {
   id: "worship",
     title: "3. Daily Worship & Living",
     subtitle: "Learn practical worship, the Islamic calendar, and everyday ethical choices",
