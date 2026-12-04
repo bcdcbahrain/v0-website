@@ -162,7 +162,7 @@ const gameSections: LearningSection[] = [
   },
   {
   id: "worship",
-    title: "3. Daily Worship & Living",
+    title: "2. Daily Worship & Living",
     subtitle: "Learn practical worship, the Islamic calendar, and everyday ethical choices",
     icon: Compass,
     badgeColor: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-200",
@@ -217,7 +217,7 @@ const gameSections: LearningSection[] = [
   },
   {
     id: "arabic",
-    title: "4. Quranic Arabic & Vocabulary",
+    title: "3. Quranic Arabic & Vocabulary",
     subtitle: "Learn useful Arabic words and structures through games, matching, and puzzles",
     icon: Languages,
     badgeColor: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-200",
@@ -280,7 +280,7 @@ const gameSections: LearningSection[] = [
   },
   {
     id: "prophets",
-    title: "5. Prophets, Seerah & Islamic History",
+    title: "4. Prophets, Seerah & Islamic History",
     subtitle: "Discover the Prophets, the Prophet's migration, and key events in Islamic history",
     icon: Route,
     badgeColor: "bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-200",
@@ -328,7 +328,7 @@ const gameSections: LearningSection[] = [
   },
   {
     id: "interactive-journeys",
-    title: "6. Interactive Islamic Journeys",
+    title: "5. Interactive Islamic Journeys",
     subtitle: "Explore major events and acts of worship through interactive storytelling and guided journeys",
     icon: BriefcaseBusiness,
     badgeColor: "bg-orange-500/10 text-orange-600 dark:text-orange-400 border-orange-200",
@@ -355,7 +355,7 @@ const gameSections: LearningSection[] = [
   },
   {
     id: "dawah-interfaith",
-    title: "7. Dawah & Interfaith Learning",
+    title: "6. Dawah & Interfaith Learning",
     subtitle: "For the New Muslim who is ready to understand, discuss, and share Islam thoughtfully",
     icon: ShieldQuestion,
     badgeColor: "bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-200",
@@ -376,7 +376,7 @@ const gameSections: LearningSection[] = [
   },
   {
     id: "quran",
-    title: "2. Quran & Short Surahs",
+    title: "7. Quran & Short Surahs",
     subtitle: "Build a first connection with the Quran through short, familiar Surahs and playful activities",
     icon: BookOpen,
     badgeColor: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-200",
