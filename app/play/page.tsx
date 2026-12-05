@@ -260,11 +260,17 @@ const gameSections: LearningSection[] = [
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
       },
-      {
+        {
         title: "🌴 Arabic Pronouns 📝",
         description: "Learn core Arabic pronouns by tapping matching cards.",
         category: "Grammar",
         path: "/web/arabic-pronouns.html",
+      },
+      {
+        title: "🦁 Arabic Animals & Birds 🦚",
+        description: "Learn Arabic words of animals and birds.",
+        category: "Vocabulary",
+        path: "/web/arabic-animals-birds.html",
       },
       {
         title: "🔡 Arabic Wordfind 📌",
