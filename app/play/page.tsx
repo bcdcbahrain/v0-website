@@ -363,13 +363,19 @@ const gameSections: LearningSection[] = [
     badgeColor: "bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-200",
     modules: [
       {
-        title: "Canary GORAP (Dawah Guide)",
+        title: "🦜 Canary GORAP (Dawah Guide) 🧭",
+        description: "Interactive guide teaching the GORAP method for sharing Islam in dialogues.",
+        category: "Dawah",
+        path: "/web/canary-gorap.html",
+      },
+       {
+        title: "☝️ Dawah Quest (Dawah Training Game) 🎮",
         description: "Interactive guide teaching the GORAP method for sharing Islam in dialogues.",
         category: "Dawah",
         path: "/web/canary-gorap.html",
       },
       {
-        title: "Bible Quiz & Comparative Exploration",
+        title: "✝️ Bible Quiz & Comparative Exploration 🛐",
         description: "Comparative scriptural knowledge quiz framework for interfaith conversations.",
         category: "Interfaith",
         path: "/web/bible-quiz.html",
