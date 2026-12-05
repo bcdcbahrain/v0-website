@@ -370,9 +370,9 @@ const gameSections: LearningSection[] = [
       },
        {
         title: "☝️ Dawah Quest (Dawah Training Game) 🎮",
-        description: "Interactive guide teaching the GORAP method for sharing Islam in dialogues.",
+        description: "Ali interacts with netizens of 12 different beliefs, trying to share clarity through optimal dawah.",
         category: "Dawah",
-        path: "/web/canary-gorap.html",
+        path: "/web/alibaba-game.html",
       },
       {
         title: "✝️ Bible Quiz & Comparative Exploration 🛐",
