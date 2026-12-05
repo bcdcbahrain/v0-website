@@ -20,6 +20,8 @@ const BCDC_BASE_URL = "https://cvemrafi.vercel.app";
 const KALAM_BASE_URL = "https://v0-kalam.vercel.app";
 
 const SURAH_QUIZ_NAMES = [
+  [55, "Ar-Rahman"],
+  [67, "Al-Mulk"],
   [77, "Al-Mursalat"],
   [78, "An-Naba"],
   [79, "An-Nazi'at"],
