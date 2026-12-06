@@ -369,15 +369,6 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
       {
-        title: "Hijra Journey",
-        description: "Discover the historic journey of Prophet Muhammad (PBUH) with interactive maps and historical context.",
-        category: "Interactive Journey",
-        path: "/hijra",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
-      },
-      {
         title: "40 Hadith of Imam Nawawi",
         description: "Interactive quiz testing comprehension of essential prophetic sayings.",
         category: "Hadith",
@@ -392,6 +383,15 @@ const gameSections: LearningSection[] = [
     icon: BriefcaseBusiness,
     badgeColor: "bg-orange-500/10 text-orange-600 dark:text-orange-400 border-orange-200",
     modules: [
+         {
+        title: "Hijra Journey",
+        description: "Discover the historic journey of Prophet Muhammad (PBUH) with interactive maps and historical context.",
+        category: "Interactive Journey",
+        path: "/hijra",
+        external: true,
+        tag: "KALAM",
+        baseUrl: KALAM_BASE_URL,
+      },
       {
         title: "Isra & Miraj",
         description: "Follow the Prophet's journey from Mecca to Jerusalem and ascension to the heavens with interactive storytelling.",
@@ -409,6 +409,12 @@ const gameSections: LearningSection[] = [
         external: true,
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
+      },
+       {
+        title: "Barzaq: Hereafter Journey",
+        description: "An educational game based on authentic Islamic teachings about the afterlife journey.",
+        category: "Interactive Journey",
+        path: "https://v0-barzaq.vercel.app/",
       },
     ],
   },
