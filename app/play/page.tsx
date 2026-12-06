@@ -237,7 +237,7 @@ const gameSections: LearningSection[] = [
         title: "📖 General Quiz 🏆",
         description: "Comprehensive quiz covering 400 words from the Quranic dictionary in multiple sessions.",
         category: "Vocabulary Quiz",
-        path: "/quizzes",
+        path: "/quizzes?mode=general",
         external: true,
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
