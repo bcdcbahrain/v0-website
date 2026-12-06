@@ -116,18 +116,6 @@ const gameSections: LearningSection[] = [
         path: "/web/ky-islam-easy-quiz.html",
       },
       {
-        title: "🕋 Islam Match 🌙",
-        description: "Interactive card-matching educational engine for core Islamic principles.",
-        category: "Puzzle",
-        path: "/web/islam-match.html",
-      },
-      {
-        title: "🕌 Match Islamic Terms 🔗",
-        description: "A beginner-friendly minimalist matching quiz for key Islamic terms.",
-        category: "Matching",
-        path: "/web/match-islamic-terms.html",
-      },
-      {
         title: "🧩Asma-Ul-Husna Puzzle 🎮",
         description: "Match jumbled Arabic and English Names of Allah and learn through play.",
         category: "Names of Allah",
