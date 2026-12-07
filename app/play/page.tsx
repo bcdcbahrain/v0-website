@@ -104,20 +104,20 @@ const gameSections: LearningSection[] = [
     modules: [
       {
         title: "🌱 Islam Basics 1️⃣",
-        description: "Foundational teachings and core creed interactive education engine.",
+        description: "Foundational teachings and creed in 5 interactive sessions of 10 questions each.",
         category: "Aqeedah",
         path: "/web/ky-islam-basics.html",
         tag: "Recommended First",
       },
       {
         title: "👌 Islam Easy Quiz ✅",
-        description: "Accessible beginner quiz module testing essential Islamic knowledge.",
+        description: "Quiz module on GORAP, or intro to Islamic knowledge in 5 short sessions of 10 easy questions each.",
         category: "Quiz",
         path: "/web/ky-islam-easy-quiz.html",
       },
       {
         title: "🧩Asma-Ul-Husna Puzzle 🎮",
-        description: "Match jumbled Arabic and English Names of Allah and learn through play.",
+        description: "Match jumbled Arabic and English Names of Allah through this Concentration or Memory game.",
         category: "Names of Allah",
         path: "/games/matching/divine-attributes",
         external: true,
@@ -126,13 +126,13 @@ const gameSections: LearningSection[] = [
       },
       {
         title: "9️⃣9️⃣Attributes Match (English)",
-        description: "Drag-and-drop matching game to learn the 99 Names of Allah in English.",
+        description: "Drag-and-drop matching game to learn the 99 Names of Allah and His attributes in English.",
         category: "Names of Allah",
         path: "/web/attributes-match.html",
       },
       {
         title: "9️⃣9️⃣ Attributes Match (ௐ Tamil)",
-        description: "Drag-and-drop game to learn the 99 Names of Allah in Tamil.",
+        description: "Drag-and-drop game to learn the 99 Names of Allah and His attributes  in Tamil.",
         category: "Names of Allah",
         path: "/web/tamil-attributes.html",
       },
