@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'react'; 
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
@@ -241,7 +241,7 @@ const gameSections: LearningSection[] = [
       },
        {
         title: "📖 Divine Attributes Quiz ✅",
-        description: "Explore 50 Arabic names and attributes of Allah across five sessions.",
+        description: "Explore 99 Arabic names and attributes of Allah across 10 sessions of 10 names each.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/divine-attributes",
         external: true,
