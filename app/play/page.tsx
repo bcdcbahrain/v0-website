@@ -241,7 +241,7 @@ const gameSections: LearningSection[] = [
       },
        {
         title: "📖 Divine Attributes Quiz ✅",
-        description: "Explore 99 Arabic names and attributes of Allah across 10 sessions of 10 names each.",
+        description: "Explore 99 Arabic names and attributes of Allah across 10 sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/divine-attributes",
         external: true,
@@ -259,7 +259,7 @@ const gameSections: LearningSection[] = [
       },
          {
         title: "🪦 Quiz on the Afterlife 🏆",
-        description: "Challenge yourself and learn 50 Quranic terms and concepts about the Hereafter.",
+        description: "Challenge yourself and learn 128 Quranic terms and concepts about the Hereafter.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/afterlife",
         external: true,
@@ -268,7 +268,7 @@ const gameSections: LearningSection[] = [
       },
       {
         title: "🌿 Ethics & Morality Quiz ⌛",
-        description: "Build your understanding of 50 Quranic words for character and conduct.",
+        description: "Build your understanding of 130 Quranic words for character and conduct in 13 sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/ethics",
         external: true,
@@ -277,7 +277,7 @@ const gameSections: LearningSection[] = [
       },
         {
         title: "🕋 Quiz on Worship 📖",
-        description: "Learn 50 Arabic terms connected with worship and pilgrimage.",
+        description: "Learn 118 Arabic terms connected with worship and pilgrimage in 12 sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/worship",
         external: true,
@@ -286,7 +286,7 @@ const gameSections: LearningSection[] = [
       },
          {
         title: "🌄 Quiz on Creation 🌏",
-        description: "Explore 50 Quranic words about the heavens, earth, weather and living things.",
+        description: "Explore 137 Quranic words about the heavens, earth, weather and living things in 14 sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/creation",
         external: true,
@@ -295,7 +295,7 @@ const gameSections: LearningSection[] = [
       },
       {
         title: "📖 Quiz on Quranic Stories 🗣️",
-        description: "Explore 50 words and story-related terms from Quranic narratives.",
+        description: "Explore 136 words and story-related terms from Quranic narratives in 14 sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/stories",
         external: true,
@@ -304,7 +304,7 @@ const gameSections: LearningSection[] = [
       },
        {
         title: "🏆 Quiz on Revelation 📄",
-        description: "Learn 50 terms connected with revelation, scripture and recitation.",
+        description: "Learn 127 terms connected with revelation, scripture and recitation in 13 sessions.",
         category: "Vocabulary Quiz",
         path: "/quizzes/categories/revelation",
         external: true,
