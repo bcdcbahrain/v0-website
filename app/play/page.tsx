@@ -431,6 +431,12 @@ const gameSections: LearningSection[] = [
         category: "Dawah",
         path: "/web/canary-gorap.html",
       },
+         {
+        title: "☝️ Aladdin Dawah Game 💻",
+        description: "You as Aladdin can track your personal best score for trying your Dawah skills on four online visitors.",
+        category: "Dawah",
+        path: "/web/aladdin-dawah-game.html",
+      },
        {
         title: "☝️ Dawah Quest (Dawah Training Game) 🎮",
         description: "Ali interacts with netizens of 12 different beliefs, trying to share clarity through optimal dawah.",
