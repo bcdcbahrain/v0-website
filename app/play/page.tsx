@@ -438,8 +438,8 @@ const gameSections: LearningSection[] = [
         path: "/web/aladdin-dawah-game.html",
       },
        {
-        title: "☝️ Dawah Quest (Dawah Training Game) 🎮",
-        description: "Ali interacts with netizens of 12 different beliefs, trying to share clarity through optimal dawah.",
+        title: "☝️ Aisha's Dawah Quest 🎮",
+        description: "Aisha interacts with hostel residents of 12 different beliefs, trying to share clarity through dawah.",
         category: "Dawah",
         path: "/web/alibaba-game.html",
       },
