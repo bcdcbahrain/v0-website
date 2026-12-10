@@ -320,8 +320,9 @@ const gameSections: LearningSection[] = [
       },
          {
         title: "🐪 Arabic Quiz 📝",
-        description: "Answer 11 questions on most basic conversational Arabic, like: What is your name?",
-        category: "Modern Standard Arabic",
+        description: "Answer 100 questions on conversational Arabic, begining with: What is your name?",
+        category: "Conversational Arabic",
+        tag: "MSA",
         path: "/web/arabic-quiz.html",
       },
         {
