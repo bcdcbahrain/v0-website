@@ -279,6 +279,13 @@ const gameSections: LearningSection[] = [
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
       },
+       {
+        title: "🪧 Signs of the Quran 📗",
+        description: "Read the emojis and identify what from the Quran they describe.",
+        category: "Vocabulary",
+        tag: "Fun-Fact",
+        path: "/web/quran-signs.html",
+      },
       {
         title: "🌿 Ethics & Morality Quiz ⌛",
         description: "Build your understanding of 130 Quranic words for character and conduct in 13 sessions.",
