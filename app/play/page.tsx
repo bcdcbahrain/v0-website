@@ -205,6 +205,12 @@ const gameSections: LearningSection[] = [
         path: "/web/heart-tazkiyah.html",
       },
       {
+        title: "🦠 COVID & Qawaid ⚖️",
+        description: "Discover how the 8Ws of COVID-19—from hygiene to vaccines—align with Legal Maxims or Qawaaid",
+        category: "Disaster Living",
+        path: "/web/qawaid-covid.html",
+      },
+      {
         title: "💖 For All Moms 👩(Ummi)",
         description: "Animative, heartfelt compendium of supplications (Duas) for mothers.",
         category: "Dua",
