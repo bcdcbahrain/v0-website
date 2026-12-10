@@ -470,6 +470,12 @@ const gameSections: LearningSection[] = [
         category: "Dawah",
         path: "/web/alibaba-game.html",
       },
+       {
+        title: "🎄 X'Mas & New Year Dreams🦌",
+        description: "Contemplate the Oneness of Allah through Surah Al-Ikhlas and privately record your dreams for Islam in the New Year.",
+        category: "Dawah",
+        path: "/web/xmas-dreams.html",
+      },
       {
         title: "✝️ Bible Quiz & Comparative Exploration 🛐",
         description: "Comparative scriptural knowledge quiz framework for interfaith conversations.",
