@@ -109,11 +109,18 @@ const gameSections: LearningSection[] = [
         path: "/web/ky-islam-basics.html",
         tag: "Recommended First",
       },
-      {
+       {
         title: "👌 Islam Easy Quiz ✅",
         description: "Quiz module on GORAP, or intro to Islamic knowledge in 5 short sessions of 10 easy questions each.",
         category: "Quiz",
         path: "/web/ky-islam-easy-quiz.html",
+      },
+       {
+        title: "📢 Islamophobia Quiz 🤝",
+        description: "Think of a number and get a bonus thought on Islamophobia!",
+        category: "Islamophobia",
+        path: "/web/islamophobia-quiz.html",
+        tag: "Fun-Fact",
       },
       {
         title: "🧩Asma-Ul-Husna Puzzle 🎮",
@@ -310,6 +317,12 @@ const gameSections: LearningSection[] = [
         external: true,
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
+      },
+         {
+        title: "🐪 Arabic Quiz 📝",
+        description: "Answer 11 questions on most basic conversational Arabic, like: What is your name?",
+        category: "Modern Standard Arabic",
+        path: "/web/arabic-quiz.html",
       },
         {
         title: "🌴 Arabic Pronouns 📝",
