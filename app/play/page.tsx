@@ -458,16 +458,25 @@ const gameSections: LearningSection[] = [
         category: "Dawah",
         path: "/web/canary-gorap.html",
       },
-         {
+        {
         title: "☝️ Aladdin Dawah Game 💻",
         description: "You as Aladdin can track your personal best score for trying your Dawah skills on four online visitors.",
         category: "Dawah",
+        tag: "Simulation",
         path: "/web/aladdin-dawah-game.html",
+      },
+      {
+        title: "☝️ WhatsApp Dawah Game 💻",
+        description: "You as Daee can respond using prompted suggestions to online visitors seeking clarity on their faith.",
+        category: "Dawah",
+        tag: "Simulation",
+        path: "/web/whatsapp-dawah.html",
       },
        {
         title: "☝️ Aisha's Dawah Quest 🎮",
         description: "Aisha interacts with hostel residents of 12 different beliefs, trying to share clarity through dawah.",
         category: "Dawah",
+        tag: "Simulation",
         path: "/web/alibaba-game.html",
       },
        {
