@@ -116,6 +116,18 @@ const gameSections: LearningSection[] = [
         path: "/web/ky-islam-easy-quiz.html",
       },
        {
+        title: "🕌 Islamic Foundations Match -I 🔗",
+        description: "Master the pillars of Islam, Imaan, Salah, Sawm, Zakah & Hajj ->foundational.",
+        category: "Matching",
+        path: "/web/four-foundations-match.html",
+      },
+      {
+        title: "🕌 Islamic Foundations Match -II 🔗",
+        description: "Master the pillars of  Wudu, Shahadah Conditions, Levels of Din & Maqasid al-Shariah.",
+        category: "Matching",
+        path: "/web/islamic-foundations-match.html",
+       },
+       {
         title: "📢 Islamophobia Quiz 🤝",
         description: "Think of a number and get a bonus thought on Islamophobia!",
         category: "Islamophobia",
@@ -143,19 +155,7 @@ const gameSections: LearningSection[] = [
         category: "Names of Allah",
         path: "/web/tamil-attributes.html",
       },
-      {
-        title: "🕌 Islamic Foundations Match -I 🔗",
-        description: "Master the pillars of Islam, Imaan, Salah, Sawm, Zakah & Hajj ->foundational.",
-        category: "Matching",
-        path: "/web/four-foundations-match.html",
-      },
-      {
-        title: "🕌 Islamic Foundations Match -II 🔗",
-        description: "Master the pillars of  Wudu, Shahadah Conditions, Levels of Din & Maqasid al-Shariah.",
-        category: "Matching",
-        path: "/web/islamic-foundations-match.html",
-       },
-    ],
+     ],
   },
   {
   id: "worship",
