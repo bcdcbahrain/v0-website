@@ -479,6 +479,13 @@ const gameSections: LearningSection[] = [
         tag: "Simulation",
         path: "/web/alibaba-game.html",
       },
+      {
+        title: "☝️ Daee's Selfie 🪞",
+        description: "A audit system for DAees facing friction on street, face-2-face, or in 1-on-1 online chatrooms.",
+        category: "Dawah",
+        tag: "Draft",
+        path: "/web/daee-sefie.html",
+      },
        {
         title: "🎄 X'Mas & New Year Dreams🦌",
         description: "Contemplate the Oneness of Allah through Surah Al-Ikhlas and privately record your dreams for Islam in the New Year.",
