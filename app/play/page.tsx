@@ -481,7 +481,7 @@ const gameSections: LearningSection[] = [
       },
       {
         title: "☝️ Daee's Selfie 🪞",
-        description: "A audit system for DAees facing friction on street, face-2-face, or in 1-on-1 online chatrooms.",
+        description: "A audit system for daees facing friction on street, face-2-face, or in 1-on-1 online chatrooms.",
         category: "Dawah",
         tag: "Draft",
         path: "/web/daee-sefie.html",
