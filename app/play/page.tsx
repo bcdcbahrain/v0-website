@@ -469,7 +469,7 @@ const gameSections: LearningSection[] = [
         title: "☝️ WhatsApp Dawah Game 💻",
         description: "You as Daee can respond using prompted suggestions to online visitors seeking clarity on their faith.",
         category: "Dawah",
-        tag: "Simulation",
+        tag: "Draft",
         path: "/web/whatsapp-dawah.html",
       },
        {
