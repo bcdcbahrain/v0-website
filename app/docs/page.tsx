@@ -1052,7 +1052,7 @@ export default function DocsPage() {
                                   )}
                               <Button asChild size="sm" variant="outline" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
                                 <a href={resource.downloadUrl} target="_blank" rel="noopener noreferrer" download>
-                                  <Download className="mr-2 h-4 w-4" /> Download
+                                  <Download className="mr-2 h-4 w-4" /> Download PDF
                                 </a>
                               </Button>
                             </div>
