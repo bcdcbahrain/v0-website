@@ -755,7 +755,7 @@ const categories: Section[] = [
         description: "The Beautiful End: Signs, significance, and pursuit of a righteous transition into the Hereafter.",
         category: "Intermediate",
         status: "New",
-        type: "PDF Guide",
+        type: "Download Word & PDF Guide",
         icon: FileText,
         driveUrl: "/docs/husn-al-khatima.docx",
         downloadUrl: "/docs/husn-al-khatima.pdf",
