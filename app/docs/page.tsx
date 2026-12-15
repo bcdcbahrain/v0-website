@@ -757,7 +757,7 @@ const categories: Section[] = [
         status: "New",
         type: "PDF Guide",
         icon: FileText,
-        driveUrl: "/docs/husn-al-khatima.pdf",
+        driveUrl: "/docs/husn-al-khatima.docx",
         downloadUrl: "/docs/husn-al-khatima.pdf",
       },
       {
