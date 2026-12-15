@@ -761,6 +761,16 @@ const categories: Section[] = [
         downloadUrl: "/docs/husn-al-khatima.pdf",
       },
       {
+        title: "Al Istiʿādhah & Al Basmalah",
+        description: "The Rationale and significance in starting with the name of the Creator.",
+        category: "Intermediate",
+        status: "New",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/istiadhah-basmalah.docx",
+        downloadUrl: "/docs/istiadhah-basmalah.pdf",
+      },
+      {
         title: "Be Like The Bee",
         description: "Exploring Bio-mimicry, natural mechanics and spiritual reflections in Surah An-Nahl",
         category: "Intermediate",
