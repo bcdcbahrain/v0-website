@@ -1000,7 +1000,9 @@ export default function DocsPage() {
 
                 <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 mb-10">
                   {displayedResources.map((resource, index) => {
-                    const IconComponent = resource.icon;
+                   const IconComponent = resource.icon;
+                    // true when this card points at an editable Word source
+                    const isWord = Boolean(resource.wordUrl) || /\.docx?(\?|#|$)/i.test(resource.driveUrl);
                     return (
                       <Card key={index} className="group transition-all hover:shadow-lg flex flex-col">
                         <CardHeader className="pb-4">
@@ -1030,19 +1032,24 @@ export default function DocsPage() {
                               {resource.type}
                             </span>
                             <div className="flex items-center gap-2">
-                              {resource.wordUrl ? (
-                                <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
-                                  <a href={toDownloadUrl(resource.wordUrl)} target="_blank" rel="noopener noreferrer" download>
-                                    <FileText className="mr-2 h-4 w-4" /> Word
-                                  </a>
-                                </Button>
-                              ) : (
-                                <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
-                                  <a href={resource.driveUrl} target="_blank" rel="noopener noreferrer">
-                                    <Eye className="mr-2 h-4 w-4" /> View
-                                  </a>
-                                </Button>
-                              )}
+                              {isWord ? (
+                                    <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
+                                      <a
+                                        href={resource.wordUrl ? toDownloadUrl(resource.wordUrl) : resource.driveUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        download
+                                      >
+                                        <Download className="mr-2 h-4 w-4" /> Word
+                                      </a>
+                                    </Button>
+                                  ) : (
+                                    <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
+                                      <a href={resource.driveUrl} target="_blank" rel="noopener noreferrer">
+                                        <Eye className="mr-2 h-4 w-4" /> View
+                                      </a>
+                                    </Button>
+                                  )}
                               <Button asChild size="sm" variant="outline" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
                                 <a href={resource.downloadUrl} target="_blank" rel="noopener noreferrer" download>
                                   <Download className="mr-2 h-4 w-4" /> Download
