@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
+  type LucideIcon,
   AlarmClockCheck,
   BookOpen,
   BookOpenCheck,
@@ -37,7 +38,51 @@ import {
   ChevronUp,
 } from "lucide-react";
 
-const categories = [
+type Resource = {
+  title: string;
+  description: string;
+  category: string;
+  status?: string;
+  type: string;
+  icon: LucideIcon;
+  /** In-browser preview link (kept for resources that have no Word source). */
+  driveUrl: string;
+  /** Direct PDF download link. */
+  downloadUrl: string;
+  /**
+   * Optional: the editable Word (.docx) source document this resource was built from.
+   * Paste the Google Drive "view" link of the .docx (or of a Google Doc).
+   * When present, the "View" button is replaced by a "Word" download button.
+   */
+  wordUrl?: string;
+};
+
+type Section = {
+  id: string;
+  title: string;
+  description: string;
+  resources: Resource[];
+};
+
+/**
+ * Turns a Google Drive / Google Docs viewing link into a direct download link.
+ * Anything that is not a Google link (e.g. "/docs/foo.docx") is returned unchanged.
+ */
+function toDownloadUrl(url: string): string {
+  // Google Doc -> export as .docx
+  const doc = url.match(/docs\.google\.com\/document\/d\/([a-zA-Z0-9_-]+)/);
+  if (doc) return `https://docs.google.com/document/d/${doc[1]}/export?format=docx`;
+
+  // Drive file -> direct download
+  const drive = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+  if (url.includes('drive.google.com') && drive) {
+    return `https://drive.google.com/uc?export=download&id=${drive[1]}`;
+  }
+
+  return url;
+}
+
+const categories: Section[] = [
   {
     id: "getting-started",
     title: "Getting Started",
@@ -985,11 +1030,19 @@ export default function DocsPage() {
                               {resource.type}
                             </span>
                             <div className="flex items-center gap-2">
-                              <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
-                                <a href={resource.driveUrl} target="_blank" rel="noopener noreferrer">
-                                  <Eye className="mr-2 h-4 w-4" /> View
-                                </a>
-                              </Button>
+                              {resource.wordUrl ? (
+                                <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
+                                  <a href={toDownloadUrl(resource.wordUrl)} target="_blank" rel="noopener noreferrer" download>
+                                    <FileText className="mr-2 h-4 w-4" /> Word
+                                  </a>
+                                </Button>
+                              ) : (
+                                <Button asChild size="sm" variant="secondary" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
+                                  <a href={resource.driveUrl} target="_blank" rel="noopener noreferrer">
+                                    <Eye className="mr-2 h-4 w-4" /> View
+                                  </a>
+                                </Button>
+                              )}
                               <Button asChild size="sm" variant="outline" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
                                 <a href={resource.downloadUrl} target="_blank" rel="noopener noreferrer" download>
                                   <Download className="mr-2 h-4 w-4" /> Download
