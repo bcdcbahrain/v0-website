@@ -148,6 +148,16 @@ const categories: Section[] = [
         driveUrl: "https://drive.google.com/file/d/1JhX0G6sTJ-nmQEOpEW5PJcsztAuswbmM/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1JhX0G6sTJ-nmQEOpEW5PJcsztAuswbmM",
       },
+      {
+        title: "On Confirming Death",
+        description: "Guide to Immediate Rites, Washing, and Shrouding.",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/death-confirmed.docx",
+        downloadUrl: "/docs/death-confirmed.pdf",
+      },
     ],
   },
   {
@@ -251,6 +261,16 @@ const categories: Section[] = [
         icon: FileText,
         driveUrl: "/docs/ayat-ul-kursi.docx",
         downloadUrl: "/docs/ayat-ul-kursi.pdf",
+      },
+      {
+        title: "At-Tadabbur or Pondering",
+        description: "Contemplation and Reflection on the Quran.",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/at-tadabbur.docx",
+        downloadUrl: "/docs/at-tadabbur.pdf",
       },
       {
         title: "Reclaiming the Forgotten Sunnah",
