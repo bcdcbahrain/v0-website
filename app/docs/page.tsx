@@ -232,6 +232,26 @@ const categories: Section[] = [
     title: "Scripture & Sources",
     description: "Resources relating to the Quran and the Prophetic traditions.",
     resources: [
+         {
+        title: "Al Istiʿādhah & Al Basmalah",
+        description: "The Rationale and significance in starting with the name of the Creator.",
+        category: "Intermediate",
+        status: "New",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/istiadhah-basmalah.docx",
+        downloadUrl: "/docs/istiadhah-basmalah.pdf",
+      },
+       {
+        title: "The Verse of the Throne",
+        description: "Understanding the Majesty, Meaning, and Spiritual Sheild of The Greatest Verse.",
+        category: "Intermediate",
+        status: "New",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/ayat-ul-kursi.docx",
+        downloadUrl: "/docs/ayat-ul-kursi.pdf",
+      },
       {
         title: "Reclaiming the Forgotten Sunnah",
         description: "Reclaiming the greatest service to Humanity",
@@ -759,16 +779,6 @@ const categories: Section[] = [
         icon: FileText,
         driveUrl: "/docs/husn-al-khatima.docx",
         downloadUrl: "/docs/husn-al-khatima.pdf",
-      },
-      {
-        title: "Al Istiʿādhah & Al Basmalah",
-        description: "The Rationale and significance in starting with the name of the Creator.",
-        category: "Intermediate",
-        status: "New",
-        type: "Download Word & PDF Guide",
-        icon: FileText,
-        driveUrl: "/docs/istiadhah-basmalah.docx",
-        downloadUrl: "/docs/istiadhah-basmalah.pdf",
       },
       {
         title: "Be Like The Bee",
