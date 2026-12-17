@@ -236,7 +236,7 @@ const categories: Section[] = [
         title: "Al Istiʿādhah & Al Basmalah",
         description: "The Rationale and significance in starting with the name of the Creator.",
         category: "Intermediate",
-        status: "New",
+        status: "Draft",
         type: "Download Word & PDF Guide",
         icon: FileText,
         driveUrl: "/docs/istiadhah-basmalah.docx",
@@ -246,7 +246,7 @@ const categories: Section[] = [
         title: "The Verse of the Throne",
         description: "Understanding the Majesty, Meaning, and Spiritual Sheild of The Greatest Verse.",
         category: "Intermediate",
-        status: "New",
+        status: "Draft",
         type: "Download Word & PDF Guide",
         icon: FileText,
         driveUrl: "/docs/ayat-ul-kursi.docx",
@@ -774,7 +774,7 @@ const categories: Section[] = [
         title: "Husn-Al-Khatima",
         description: "The Beautiful End: Signs, significance, and pursuit of a righteous transition into the Hereafter.",
         category: "Intermediate",
-        status: "New",
+        status: "Draft",
         type: "Download Word & PDF Guide",
         icon: FileText,
         driveUrl: "/docs/husn-al-khatima.docx",
@@ -1072,7 +1072,7 @@ export default function DocsPage() {
                                   )}
                               <Button asChild size="sm" variant="outline" className="flex-1 opacity-90 transition-opacity group-hover:opacity-100">
                                 <a href={resource.downloadUrl} target="_blank" rel="noopener noreferrer" download>
-                                  <Download className="mr-2 h-4 w-4" /> Download PDF
+                                  <Download className="mr-2 h-4 w-4" /> PDF
                                 </a>
                               </Button>
                             </div>
