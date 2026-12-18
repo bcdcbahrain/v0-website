@@ -148,16 +148,6 @@ const categories: Section[] = [
         driveUrl: "https://drive.google.com/file/d/1JhX0G6sTJ-nmQEOpEW5PJcsztAuswbmM/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1JhX0G6sTJ-nmQEOpEW5PJcsztAuswbmM",
       },
-      {
-        title: "On Confirming Death",
-        description: "Guide to Immediate Rites, Washing, and Shrouding.",
-        category: "Intermediate",
-        status: "Draft",
-        type: "Download Word & PDF Guide",
-        icon: FileText,
-        driveUrl: "/docs/death-confirmed.docx",
-        downloadUrl: "/docs/death-confirmed.pdf",
-      },
     ],
   },
   {
@@ -358,6 +348,16 @@ const categories: Section[] = [
         icon: Users,
         driveUrl: "https://drive.google.com/file/d/1mk2mdB3HygqWXPfCr_mfLupsaSR7MlMt/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1mk2mdB3HygqWXPfCr_mfLupsaSR7MlMt",
+      },
+      {
+        title: "On Confirming Death",
+        description: "Guide to Immediate Rites, Washing, and Shrouding.",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/death-confirmed.docx",
+        downloadUrl: "/docs/death-confirmed.pdf",
       },
       {
         title: "Wudu Essentials",
