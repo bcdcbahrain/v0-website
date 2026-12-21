@@ -800,6 +800,16 @@ const categories: Section[] = [
         driveUrl: "/docs/husn-al-khatima.docx",
         downloadUrl: "/docs/husn-al-khatima.pdf",
       },
+       {
+        title: "Miracles at Badr",
+        description: "A historical study of the definitive turning point in Islam.",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/badr-miracles.docx",
+        downloadUrl: "/docs/badr-miracles.pdf",
+      },
       {
         title: "Be Like The Bee",
         description: "Exploring Bio-mimicry, natural mechanics and spiritual reflections in Surah An-Nahl",
