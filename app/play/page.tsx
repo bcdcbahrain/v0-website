@@ -3,13 +3,14 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import IqraQuizzesSection, { IQRA_QUIZ_COUNT } from "@/components/IqraQuizzesSection";
+import { IQRA_QUIZZES } from "@/lib/iqra-quizzes";
 import {
   Gamepad2,
   BookOpen,
   Heart,
   Compass,
   ExternalLink,
+  GraduationCap,
   Sparkles,
   Languages,
   ShieldQuestion,
@@ -19,6 +20,7 @@ import {
 
 const BCDC_BASE_URL = "https://cvemrafi.vercel.app";
 const KALAM_BASE_URL = "https://v0-kalam.vercel.app";
+const IQRA_BASE_URL = "https://iqrar.vercel.app";
 
 const SURAH_QUIZ_NAMES = [
   [55, "Ar-Rahman"],
@@ -70,6 +72,18 @@ const additionalSurahQuizzes: GameModule[] =
     tag: "KALAM",
     baseUrl: KALAM_BASE_URL,
   }));
+
+const iqraQuizModules: GameModule[] = IQRA_QUIZZES.map(
+  ([slug, title, group, easy, intermediate, advanced]) => ({
+    title,
+    description: `${easy} easy, ${intermediate} intermediate and ${advanced} advanced questions.`,
+    category: group,
+    path: `/subjects/${slug}`,
+    external: true,
+    tag: "IQRA",
+    baseUrl: IQRA_BASE_URL,
+  })
+);
 
 export const metadata = {
   title: 'Play (Learn via Fun & Games) - BCDC',
@@ -572,17 +586,18 @@ const gameSections: LearningSection[] = [
         tag: "KALAM",
         baseUrl: KALAM_BASE_URL,
       },
-       {
-        title: "📖 Surah Al-Ikhlas Quiz 1️⃣1️⃣1️⃣",
-        description: "Challenge yourself by testing your knowledge of Surah Al-Ikhlas.",
-        category: "Surah Quiz",
-        path: "/quizzes/surah/111",
-        external: true,
-        tag: "KALAM",
-        baseUrl: KALAM_BASE_URL,
+         ...additionalSurahQuizzes,
+        ],
       },
-        ...additionalSurahQuizzes,
-      <IqraQuizzesSection />
+      {
+        id: "iqra-quizzes",
+        title: "8. IQRA Quizzes",
+        subtitle: "Test yourself subject by subject, in sections of ten questions, at three levels",
+        icon: GraduationCap,
+        badgeColor: "bg-teal-500/10 text-teal-600 dark:text-teal-400 border-teal-200",
+        modules: iqraQuizModules,
+      },
+    ];    
     ],
   },
 ];
