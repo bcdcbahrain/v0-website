@@ -262,6 +262,16 @@ const categories: Section[] = [
         driveUrl: "/docs/at-tadabbur.docx",
         downloadUrl: "/docs/at-tadabbur.pdf",
       },
+       {
+        title: "Virtues of Surah Al-Mulk",
+        description: "Exploring the Excellence, Virtues, and Protection of Surah Al-Mulk.",
+        category: "Beginner",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/mulk-virtues.docx",
+        downloadUrl: "/docs/mulk-virtues.pdf",
+      },
       {
         title: "Reclaiming the Forgotten Sunnah",
         description: "Reclaiming the greatest service to Humanity",
