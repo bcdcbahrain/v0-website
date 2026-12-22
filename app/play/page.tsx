@@ -3,6 +3,7 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import IqraQuizzesSection, { IQRA_QUIZ_COUNT } from "@/components/IqraQuizzesSection";
 import {
   Gamepad2,
   BookOpen,
@@ -581,6 +582,7 @@ const gameSections: LearningSection[] = [
         baseUrl: KALAM_BASE_URL,
       },
         ...additionalSurahQuizzes,
+      <IqraQuizzesSection />
     ],
   },
 ];
