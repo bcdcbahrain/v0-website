@@ -341,7 +341,7 @@ const gameSections: LearningSection[] = [
         {
         title: "🌴 Arabic Pronouns 📝",
         description: "Learn core Arabic pronouns by tapping matching cards.",
-        category: "Grammar",
+        category: "Grammar Game",
         path: "/web/arabic-pronouns.html",
       },
       {
@@ -357,10 +357,16 @@ const gameSections: LearningSection[] = [
         path: "/web/arabic-wordfind.html",
       },
       {
-        title: "🌴 Arabic Cases & Idafah Games 🎯",
+        title: "🌴 Arabic Cases ➕ Idafah: Word 👊",
         description: "Dropdown and drag-and-drop challenges for noun cases and possession constructs.",
         category: "Grammar Drill",
         path: "/web/arabic-idafah-i.html",
+      },
+       {
+        title: "💫 Arabic Cases 🎮 50 Sentences 🎯",
+        description: "A fun, interactive full-sentence drills on cases built just for English speakers.",
+        category: "Grammar Game",
+        path: "/web/irab.html",
       },
     ],
   },
