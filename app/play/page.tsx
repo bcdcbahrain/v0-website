@@ -600,7 +600,7 @@ const gameSections: LearningSection[] = [
     ];    
 
 export default function PlayPage() {
-  // Calculate the grand total of all modules across all 7 sections
+  // Calculate the grand total of all modules across all 8 sections
   const totalModules = gameSections.reduce(
     (sum, section) => sum + section.modules.length,
     0
@@ -695,7 +695,7 @@ export default function PlayPage() {
                               module.category === "Interactive Story" ||
                               module.category === "Hajj Journey"
                                 ? "Explore"
-                                : "Launch Game"}
+                                : "Launch Page"}
                             </span>
                             <ExternalLink className="w-4 h-4" />
                           </a>
