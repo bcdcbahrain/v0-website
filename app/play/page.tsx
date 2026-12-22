@@ -598,9 +598,6 @@ const gameSections: LearningSection[] = [
         modules: iqraQuizModules,
       },
     ];    
-    ],
-  },
-];
 
 export default function PlayPage() {
   // Calculate the grand total of all modules across all 7 sections
