@@ -262,6 +262,16 @@ const categories: Section[] = [
         driveUrl: "/docs/at-tadabbur.docx",
         downloadUrl: "/docs/at-tadabbur.pdf",
       },
+         {
+        title: "Virtues of Surah Al-Baqarah",
+        description: "A Comprehensive Guide to the Pinnacle of The Quran.",
+        category: "Beginner",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/virtues-surah-baqarah.docx",
+        downloadUrl: "/docs/virtues-surah-baqarah.pdf",
+      },
        {
         title: "Virtues of Surah Al-Mulk",
         description: "Exploring the Excellence, Virtues, and Protection of Surah Al-Mulk.",
