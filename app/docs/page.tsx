@@ -639,6 +639,16 @@ const categories: Section[] = [
         driveUrl: "https://drive.google.com/file/d/1o0I7BsSDtuJ_w1dA_m-tprs9xN3oYMqU/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1o0I7BsSDtuJ_w1dA_m-tprs9xN3oYMqU",
       },
+       {
+        title: "A Mercy to Mankind",
+        description: "A glimpse into the character of  the Noble Messenger of Islam",
+        category: "Beginner",
+        status: "New",
+        type: "PDF Guide",
+        icon: Heart,
+        driveUrl: "https://drive.google.com/file/d/1F_bCLKs62fPdhxw875sJVUsx-UV-Em50/view?usp=sharing",
+        downloadUrl: "https://drive.google.com/uc?export=download&id=1F_bCLKs62fPdhxw875sJVUsx-UV-Em50",
+      },
       {
         title: "Beyond The Sword",
         description: "Why did Prophet Muhammad (SA) Fight Battles.",
