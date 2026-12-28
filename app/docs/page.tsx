@@ -165,6 +165,16 @@ const categories: Section[] = [
         driveUrl: "https://drive.google.com/file/d/1psU_pQCZeRys-vR3Y-zwV24nWJ49gppA/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1psU_pQCZeRys-vR3Y-zwV24nWJ49gppA",
       },
+       {
+        title: "The Primordial Covenant",
+        description: "The Journey of The Soul from Alam-e-Arwah to the Earthly Trial.",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/primordial-covenant.docx",
+        downloadUrl: "/docs/primordial-covenant.pdf",
+      },
       {
         title: "The Worldly Mirage",
         description: "Deceptions of the Worldly Life.",
