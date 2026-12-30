@@ -410,6 +410,16 @@ const categories: Section[] = [
         downloadUrl: "/docs/science-dhikr.pdf",
       },
       {
+        title: "The Power of Repentance",
+        description: "The Amazing Power of seeking Forgiveness (Istighfar).",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/power-astaghfirullah.pdf",
+        downloadUrl: "/docs/power-astaghfirullah.pdf",
+      },
+      {
         title: "On Confirming Death",
         description: "Guide to Immediate Rites, Washing, and Shrouding.",
         category: "Intermediate",
