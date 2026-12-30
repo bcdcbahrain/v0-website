@@ -416,7 +416,7 @@ const categories: Section[] = [
         status: "Draft",
         type: "Download Word & PDF Guide",
         icon: FileText,
-        driveUrl: "/docs/power-astaghfirullah.pdf",
+        driveUrl: "/docs/power-astaghfirullah.docx",
         downloadUrl: "/docs/power-astaghfirullah.pdf",
       },
       {
