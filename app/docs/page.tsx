@@ -741,7 +741,7 @@ const categories: Section[] = [
       },
         {
           title: "கிறிஸ்துமஸ் பற்றிய இஸ்லாமியப் பார்வை",
-          description: "Historical Origins, Scriptural Analysis, and the Islamic Perspective of X-Mas",
+          description: "கிறிஸ்துமஸின் வரலாற்று மூலங்கள், வேதப் பகுப்பாய்வு மற்றும் இஸ்லாமியக் கண்ணோட்டம்",
           category: "Advanced",
           status: "In Tamil",
           type: "PPT-PDF",
