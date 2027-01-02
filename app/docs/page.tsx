@@ -856,6 +856,16 @@ const categories: Section[] = [
         driveUrl: "https://drive.google.com/file/d/1fHJroqUvFNkhxJzqBDqt259wQ7TmpOtH/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1fHJroqUvFNkhxJzqBDqt259wQ7TmpOtH",
       },
+          {
+          title: "The Point of Return",
+          description: "Resilience in Toxicity: As the  Nervous System seeks refuge, and the Heart finds Allah",
+          category: "Advanced",
+          status: "New",
+          type: "PPT-PDF",
+          icon: Landmark,
+          driveUrl: "/docs/resilience-toxicity.pdf",
+          downloadUrl: "/docs/resilience-toxicity.pdf",
+        },
          {
         title: "Islamic Foundations of Coexistence",
         description: "Peace & Coexistence: Islamic Foundations for a Global Society",
