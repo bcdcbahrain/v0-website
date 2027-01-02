@@ -197,7 +197,7 @@ const categories: Section[] = [
       },
       {
         title: "Jannah: A Home Built By Allah",
-        description: "Exploring the theological names, levels, and gates of Heaven in Quran and hadeeth.",
+        description: "Exploring the theological names, and levels of Heaven in Quran and Hadeeth.",
         category: "Beginner",
         status: "New",
         type: "PDF Guide",
@@ -214,6 +214,16 @@ const categories: Section[] = [
         icon: Video,
         driveUrl: "https://drive.google.com/file/d/1gkqijiwYyObdEt0z-sTf5ZdTWbpaBOtq/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1gkqijiwYyObdEt0z-sTf5ZdTWbpaBOtq",
+      },
+      {
+        title: "The Gates of Jannah",
+        description: "The Eight Gates of Paradise, and the paths of the Believer as stated in Quran and Hadeeth.",
+        category: "Beginner",
+        status: "New",
+        type: "PDF Guide",
+        icon: Trees,
+        driveUrl: "/docs/jannah-gates.pdf",
+        downloadUrl: "/docs/jannah-gates.pdf",
       },
       {
         title: "Tahawi's Creed of Monotheism",
@@ -388,6 +398,16 @@ const categories: Section[] = [
         icon: Users,
         driveUrl: "https://drive.google.com/file/d/1hBD3JS8l9QPI1mivDTRzmZD9SL6F8UQM/view?usp=sharing",
         downloadUrl: "https://drive.google.com/uc?export=download&id=1hBD3JS8l9QPI1mivDTRzmZD9SL6F8UQM",
+      },
+       {
+        title: "The 7 Concessions in Salah after 60",
+        description: "Embracing Allah's Mercy when the body weakens.",
+        category: "Intermediate",
+        status: "Draft",
+        type: "Download Word & PDF Guide",
+        icon: FileText,
+        driveUrl: "/docs/salah-concessions.pdf",
+        downloadUrl: "/docs/salah-concessions.pdf",
       },
        {
         title: "The Ecology of Pure Giving",
