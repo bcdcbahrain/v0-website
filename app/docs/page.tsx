@@ -222,7 +222,7 @@ const categories: Section[] = [
         status: "New",
         type: "PDF Guide",
         icon: Trees,
-        driveUrl: "/docs/jannah-gates.pdf",
+        driveUrl: "/docs/jannah-gates.docx",
         downloadUrl: "/docs/jannah-gates.pdf",
       },
       {
